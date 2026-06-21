@@ -1,0 +1,231 @@
+/* ---------- Product detail ---------- */
+.product-detail {
+  padding-top: calc(var(--header-h) + var(--space-6));
+}
+
+.product-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 900px) {
+  .product-detail-grid {
+    grid-template-columns: 1.2fr 1fr;
+  }
+}
+
+/* ---------- Gallery ---------- */
+.product-gallery-main {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  background: var(--gray-100);
+  overflow: hidden;
+  margin-bottom: var(--space-3);
+}
+
+.gallery-photo {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gray-400);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--gray-100),
+    var(--gray-100) 10px,
+    var(--gray-50) 10px,
+    var(--gray-50) 20px
+  );
+}
+
+.product-gallery-thumbs {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.gallery-thumb {
+  flex: 1;
+  min-height: 44px;
+  border: 1px solid var(--gray-200);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gray-600);
+  transition: border-color 150ms var(--ease-out), color 150ms var(--ease-out);
+}
+
+.gallery-thumb.is-active {
+  border-color: var(--black);
+  color: var(--black);
+}
+
+/* ---------- Info panel ---------- */
+.product-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-info .product-tag {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: var(--space-2);
+}
+
+.product-title {
+  font-size: clamp(26px, 4vw, 34px);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: var(--space-2);
+}
+
+.product-detail-price {
+  font-size: 18px;
+  color: var(--gray-600);
+  margin-bottom: var(--space-5);
+}
+
+.size-selector {
+  margin-bottom: var(--space-5);
+}
+
+.size-selector-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: var(--space-2);
+}
+
+.size-selector-label {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.size-guide-link {
+  font-size: 13px;
+  color: var(--gray-600);
+  border-bottom: 1px solid var(--gray-400);
+}
+
+.size-guide-link:hover {
+  color: var(--black);
+  border-bottom-color: var(--black);
+}
+
+.size-options {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.size-option {
+  min-width: 56px;
+  min-height: 48px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--gray-200);
+  font-size: 14px;
+  font-weight: 600;
+  transition: border-color 150ms var(--ease-out), background-color 150ms var(--ease-out), color 150ms var(--ease-out);
+}
+
+.size-option:hover {
+  border-color: var(--black);
+}
+
+.size-option.is-selected {
+  background: var(--black);
+  border-color: var(--black);
+  color: var(--white);
+}
+
+.size-selected-note {
+  margin-top: var(--space-2);
+  font-size: 13px;
+  color: var(--gray-600);
+  min-height: 18px;
+}
+
+.add-to-bag-row {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+
+.add-to-bag,
+.view-cart-btn {
+  flex: 1;
+}
+
+.product-details-list {
+  list-style: none;
+  border-top: 1px solid var(--gray-200);
+}
+
+.product-details-list li {
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--gray-200);
+  color: var(--gray-600);
+  font-size: 14px;
+}
+
+/* ---------- Related products ---------- */
+.related-section {
+  border-top: 1px solid var(--gray-200);
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+  list-style: none;
+}
+
+@media (min-width: 768px) {
+  .related-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-4);
+  }
+}
+
+.related-tile {
+  display: block;
+}
+
+.related-tile .placeholder-tag {
+  aspect-ratio: 4 / 5;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--gray-100),
+    var(--gray-100) 10px,
+    var(--gray-50) 10px,
+    var(--gray-50) 20px
+  );
+  margin-bottom: var(--space-2);
+  overflow: hidden;
+  transition: transform 400ms var(--ease-out), box-shadow 250ms var(--ease-out);
+}
+
+.related-tile:hover .placeholder-tag {
+  transform: scale(1.04);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+
+.related-tile-label {
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 150ms var(--ease-out);
+}
+
+.related-tile:hover .related-tile-label {
+  color: var(--accent);
+}

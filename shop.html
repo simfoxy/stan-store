@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shop — ALL LIES</title>
+  <meta name="description" content="Shop the full ALL LIES tee collection. Trust Nothing." />
+  <link rel="icon" href="logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="base.css" />
+  <link rel="stylesheet" href="shop.css" />
+</head>
+<body>
+  <div class="page-loader" id="page-loader" aria-hidden="true">
+    <img src="logo.jpeg" alt="" class="page-loader-logo" />
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <button class="header-action nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <a href="index.html" class="logo">
+        <img src="logo.jpeg" alt="All Lies" width="36" height="38" />
+      </a>
+
+      <div class="header-right">
+        <a href="#" class="header-action" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+        </a>
+        <a href="#" class="header-action cart-action" aria-label="Cart, 0 items">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 4 6v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6l-2-4" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="cart-drawer" id="cart-drawer" aria-hidden="true">
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+    <div class="cart-drawer-panel" role="dialog" aria-modal="true" aria-label="Your cart">
+      <div class="cart-drawer-head">
+        <h2>Your Cart</h2>
+        <button type="button" class="cart-drawer-close" id="cart-drawer-close" aria-label="Close cart">&times;</button>
+      </div>
+      <div class="cart-drawer-body" id="cart-drawer-body"></div>
+      <div class="cart-drawer-footer" id="cart-drawer-footer" hidden></div>
+    </div>
+  </div>
+
+  <nav class="nav-panel" id="nav-panel" aria-label="Main">
+    <ul>
+      <li><a href="shop.html" aria-current="page">Shop</a></li>
+      <li><a href="index.html">About</a></li>
+    </ul>
+  </nav>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container reveal">
+        <h1 class="section-title">Shop</h1>
+        <p>The full tee collection. Trust nothing.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <ul class="product-grid reveal-group" role="list">
+          <li class="product-card">
+            <a href="product.html?id=the-contradiction">
+              <div class="product-media">
+                <div class="placeholder-tag photo-front" aria-hidden="true">Front</div>
+                <div class="placeholder-tag photo-back" aria-hidden="true">Back</div>
+                <button class="wishlist-btn" type="button" aria-pressed="false" aria-label="Add The Contradiction Tee to wishlist">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 21s-7.5-4.7-10-9.3C0.3 8 2 4 6 4c2.2 0 4 1.3 6 4 2-2.7 3.8-4 6-4 4 0 5.7 4 4 7.7-2.5 4.6-10 9.3-10 9.3z" />
+                  </svg>
+                </button>
+              </div>
+              <span class="product-tag">"Believe Nothing."</span>
+              <p class="product-name">The Contradiction Tee</p>
+              <p class="product-price">$48</p>
+            </a>
+          </li>
+          <li class="product-card">
+            <a href="product.html?id=split-reality">
+              <div class="product-media">
+                <div class="placeholder-tag photo-front" aria-hidden="true">Front</div>
+                <div class="placeholder-tag photo-back" aria-hidden="true">Back</div>
+                <button class="wishlist-btn" type="button" aria-pressed="false" aria-label="Add Split Reality Tee to wishlist">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 21s-7.5-4.7-10-9.3C0.3 8 2 4 6 4c2.2 0 4 1.3 6 4 2-2.7 3.8-4 6-4 4 0 5.7 4 4 7.7-2.5 4.6-10 9.3-10 9.3z" />
+                  </svg>
+                </button>
+              </div>
+              <span class="product-tag">"Truth Not Found."</span>
+              <p class="product-name">Split Reality Tee</p>
+              <p class="product-price">$48</p>
+            </a>
+          </li>
+          <li class="product-card">
+            <a href="product.html?id=mirror-effect">
+              <div class="product-media">
+                <div class="placeholder-tag photo-front" aria-hidden="true">Front</div>
+                <div class="placeholder-tag photo-back" aria-hidden="true">Back</div>
+                <button class="wishlist-btn" type="button" aria-pressed="false" aria-label="Add Mirror Effect Tee to wishlist">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 21s-7.5-4.7-10-9.3C0.3 8 2 4 6 4c2.2 0 4 1.3 6 4 2-2.7 3.8-4 6-4 4 0 5.7 4 4 7.7-2.5 4.6-10 9.3-10 9.3z" />
+                  </svg>
+                </button>
+              </div>
+              <span class="product-tag">Off-White — "Different From Every Angle."</span>
+              <p class="product-name">Mirror Effect Tee</p>
+              <p class="product-price">$48</p>
+            </a>
+          </li>
+          <li class="product-card">
+            <a href="product.html?id=minimal-luxury">
+              <div class="product-media">
+                <div class="placeholder-tag photo-front" aria-hidden="true">Front</div>
+                <div class="placeholder-tag photo-back" aria-hidden="true">Back</div>
+                <button class="wishlist-btn" type="button" aria-pressed="false" aria-label="Add Minimal Luxury Tee to wishlist">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 21s-7.5-4.7-10-9.3C0.3 8 2 4 6 4c2.2 0 4 1.3 6 4 2-2.7 3.8-4 6-4 4 0 5.7 4 4 7.7-2.5 4.6-10 9.3-10 9.3z" />
+                  </svg>
+                </button>
+              </div>
+              <span class="product-tag">Brown — "Everyone Is Selling A Story."</span>
+              <p class="product-name">Minimal Luxury Tee</p>
+              <p class="product-price">$52</p>
+            </a>
+          </li>
+          <li class="product-card">
+            <a href="product.html?id=barcode-concept">
+              <div class="product-media">
+                <div class="placeholder-tag photo-front" aria-hidden="true">Front</div>
+                <div class="placeholder-tag photo-back" aria-hidden="true">Back</div>
+                <button class="wishlist-btn" type="button" aria-pressed="false" aria-label="Add Barcode Concept Tee to wishlist">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 21s-7.5-4.7-10-9.3C0.3 8 2 4 6 4c2.2 0 4 1.3 6 4 2-2.7 3.8-4 6-4 4 0 5.7 4 4 7.7-2.5 4.6-10 9.3-10 9.3z" />
+                  </svg>
+                </button>
+              </div>
+              <span class="product-tag">"Scan For The Truth."</span>
+              <p class="product-name">Barcode Concept Tee</p>
+              <p class="product-price">$48</p>
+            </a>
+          </li>
+          <li class="product-card">
+            <a href="product.html?id=newspaper-style">
+              <div class="product-media">
+                <div class="placeholder-tag photo-front" aria-hidden="true">Front</div>
+                <div class="placeholder-tag photo-back" aria-hidden="true">Back</div>
+                <button class="wishlist-btn" type="button" aria-pressed="false" aria-label="Add Newspaper Style Tee to wishlist">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 21s-7.5-4.7-10-9.3C0.3 8 2 4 6 4c2.2 0 4 1.3 6 4 2-2.7 3.8-4 6-4 4 0 5.7 4 4 7.7-2.5 4.6-10 9.3-10 9.3z" />
+                  </svg>
+                </button>
+              </div>
+              <span class="product-tag">Off-White — "The Truth Isn't What It Used To Be."</span>
+              <p class="product-name">Newspaper Style Tee</p>
+              <p class="product-price">$48</p>
+            </a>
+          </li>
+          <li class="product-card">
+            <a href="product.html?id=angel-vs-devil">
+              <div class="product-media">
+                <div class="placeholder-tag photo-front" aria-hidden="true">Front</div>
+                <div class="placeholder-tag photo-back" aria-hidden="true">Back</div>
+                <button class="wishlist-btn" type="button" aria-pressed="false" aria-label="Add Angel vs Devil Tee to wishlist">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 21s-7.5-4.7-10-9.3C0.3 8 2 4 6 4c2.2 0 4 1.3 6 4 2-2.7 3.8-4 6-4 4 0 5.7 4 4 7.7-2.5 4.6-10 9.3-10 9.3z" />
+                  </svg>
+                </button>
+              </div>
+              <span class="product-tag">"Both Sides Are Lying."</span>
+              <p class="product-name">Angel vs Devil Tee</p>
+              <p class="product-price">$48</p>
+            </a>
+          </li>
+          <li class="product-card">
+            <a href="product.html?id=distressed-vintage">
+              <div class="product-media">
+                <div class="placeholder-tag photo-front" aria-hidden="true">Front</div>
+                <div class="placeholder-tag photo-back" aria-hidden="true">Back</div>
+                <button class="wishlist-btn" type="button" aria-pressed="false" aria-label="Add Distressed Vintage Tee to wishlist">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 21s-7.5-4.7-10-9.3C0.3 8 2 4 6 4c2.2 0 4 1.3 6 4 2-2.7 3.8-4 6-4 4 0 5.7 4 4 7.7-2.5 4.6-10 9.3-10 9.3z" />
+                  </svg>
+                </button>
+              </div>
+              <span class="product-tag">Washed Black — "Nothing Real Ever Stays."</span>
+              <p class="product-name">Distressed Vintage Tee</p>
+              <p class="product-price">$50</p>
+            </a>
+          </li>
+          <li class="product-card">
+            <a href="product.html?id=hidden-message">
+              <div class="product-media">
+                <div class="placeholder-tag photo-front" aria-hidden="true">Front</div>
+                <div class="placeholder-tag photo-back" aria-hidden="true">Back</div>
+                <button class="wishlist-btn" type="button" aria-pressed="false" aria-label="Add Hidden Message Tee to wishlist">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 21s-7.5-4.7-10-9.3C0.3 8 2 4 6 4c2.2 0 4 1.3 6 4 2-2.7 3.8-4 6-4 4 0 5.7 4 4 7.7-2.5 4.6-10 9.3-10 9.3z" />
+                  </svg>
+                </button>
+              </div>
+              <span class="product-tag">"The Truth Is Over-Rated."</span>
+              <p class="product-name">Hidden Message Tee</p>
+              <p class="product-price">$48</p>
+            </a>
+          </li>
+          <li class="product-card">
+            <a href="product.html?id=cyberpunk-edition">
+              <div class="product-media">
+                <div class="placeholder-tag photo-front" aria-hidden="true">Front</div>
+                <div class="placeholder-tag photo-back" aria-hidden="true">Back</div>
+                <button class="wishlist-btn" type="button" aria-pressed="false" aria-label="Add Cyberpunk Edition Tee to wishlist">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 21s-7.5-4.7-10-9.3C0.3 8 2 4 6 4c2.2 0 4 1.3 6 4 2-2.7 3.8-4 6-4 4 0 5.7 4 4 7.7-2.5 4.6-10 9.3-10 9.3z" />
+                  </svg>
+                </button>
+              </div>
+              <span class="product-tag">"Error 404: Truth Not Found."</span>
+              <p class="product-name">Cyberpunk Edition Tee</p>
+              <p class="product-price">$48</p>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo footer-logo">
+            <img src="logo.jpeg" alt="All Lies" width="56" height="59" />
+          </a>
+          <p class="footer-motto">Trust Nothing.</p>
+          <p>Vintage-inspired tees, made to be worn in, not worn out.</p>
+          <div class="social-row">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="#" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 3v10.5a3.5 3.5 0 1 1-3.5-3.5" />
+                <path d="M16 3a5 5 0 0 0 5 5" />
+              </svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M10 17l2-9m0 0a3 3 0 1 1 3 3c-1 0-2 0-2.5 1.5" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Shop</h3>
+          <ul>
+            <li><a href="shop.html">All Tees</a></li>
+            <li><a href="shop.html">The Contradiction</a></li>
+            <li><a href="shop.html">Split Reality</a></li>
+            <li><a href="shop.html">Mirror Effect</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Help</h3>
+          <ul>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="index.html">About</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 All Lies. All rights reserved.</p>
+        <p>Prices shown in USD.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="cart.js"></script>
+  <script src="shop.js"></script>
+</body>
+</html>
